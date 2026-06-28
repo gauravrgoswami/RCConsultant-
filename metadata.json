@@ -1,0 +1,6 @@
+{
+  "name": "Job Consultancy Portal",
+  "description": "A comprehensive job consultancy portal featuring specialized logins for candidates and employers, interactive job search with skill/location filters, resume uploader, and dedicated tracking pipelines for job applications and postings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
